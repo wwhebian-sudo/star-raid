@@ -1,3 +1,15 @@
+<!-- en-overview-added -->
+> **English Overview** · *Full Chinese documentation is preserved below.*
+
+# star-raid
+
+480×480 vertical shoot-'em-up (shmup) game firmware for **M5Stack CoreP4X (ESP32-P4)**.
+
+- **Hardware / Platform**: M5Stack CoreP4X (ESP32-P4)
+- **Author**: [Hebian (`wwhebian-sudo`)](https://github.com/wwhebian-sudo)
+
+---
+
 # STAR RAID · 星海突袭
 
 一个完整的竖版飞行射击游戏，跑在 **ESP32-P4** 掌上设备上。
